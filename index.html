@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Hamza Amhidi | Cybersecurity &amp; SOC Analyst Portfolio</title>
+  <meta name="description" content="Hamza Amhidi — Cybersecurity Engineering Student and SOC Analyst focused on security monitoring, vulnerability assessment, DevSecOps, and incident investigation." />
+  <meta name="keywords"    content="cybersecurity, SOC analyst, DevSecOps, SIEM, Wazuh, ELK, incident response, vulnerability assessment, penetration testing, CTF, portfolio" />
+  <meta name="author"      content="Hamza Amhidi" />
+  <meta name="robots"      content="index, follow" />
+  <meta name="referrer"    content="no-referrer" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Hamza Amhidi | Cybersecurity &amp; SOC Analyst" />
+  <meta property="og:description" content="Cybersecurity Engineering Student & SOC Analyst — detect, investigate, secure." />
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://HamzaAmhidi.dev" />
+
+  <link rel="icon" type="image/png" href="src/icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;600;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Primary navigation">
+  <div class="nav-wrap">
+
+    <!-- Logo -->
+    <a href="#hero" class="nav-logo" aria-label="Go to top" style="display:flex;align-items:center;gap:0;">
+      <span class="logo-bracket">[</span>
+      <span id="logo-typing-wrap" style="display:inline-flex;width:14ch;min-width:14ch;max-width:14ch;align-items:center;justify-content:left;overflow:hidden;">
+        <span id="logo-typing-name"></span><span class="logo-cursor" id="logo-cursor" aria-hidden="true"></span>
+      </span>
+      <span class="logo-bracket">]</span>
+    </a>
+<style>
+  #navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: var(--bg-primary, #181c20);
+    box-shadow: 0 2px 8px 0 rgba(0,0,0,0.08);
+    transition: background 0.2s;
+  }
+  body {
+    padding-top: 72px;
+  }
+  #logo-typing-wrap {
+    display: inline-flex;
+    width: 14ch;
+    min-width: 14ch;
+    max-width: 14ch;
+    font-family: 'Share Tech Mono', 'Consolas', 'monospace';
+    text-align: left;
+    white-space: pre;
+    vertical-align: middle;
+    position: relative;
+    align-items: center;
+    justify-content: left;
+    overflow: hidden;
+  }
+  #logo-typing-name {
+    display: inline;
+  }
+  .logo-cursor {
+    display: inline-block;
+    width: 1ch;
+    height: 1em;
+    background: none;
+    border-left: 2px solid #fff;
+    margin-left: -2px;
+    animation: blink-cursor 1s steps(1) infinite;
+    vertical-align: bottom;
+    position: relative;
+    left: 0;
+  }
+  @keyframes blink-cursor {
+    0%, 60% { opacity: 1; }
+    61%, 100% { opacity: 0; }
+  }
+</style>
+
+    <!-- Links -->
+    <ul class="nav-menu" id="navMenu" role="list">
+      <li><a href="#hero">Main</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Controls -->
+    <div class="nav-actions">
+      <button id="themeToggle" class="btn btn-ghost btn-sm" aria-label="Toggle theme"></button>
+      <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section id="hero" aria-label="Hero introduction">
+  <div class="hero-grid-bg"  aria-hidden="true"></div>
+  <div class="hero-radial"   aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-layout">
+
+      <!-- Left: Copy -->
+      <div class="hero-copy">
+        <p class="hero-tag" aria-hidden="true">
+          <span class="hero-tag-dot"></span>
+          Available for Hire
+        </p>
+
+        <h1 class="hero-name">
+          Hamza<br><span class="highlight">Amhidi</span>
+        </h1>
+
+        <p class="hero-title">Cybersecurity Engineering Student &nbsp;|&nbsp; SOC Analyst</p>
+
+        <p class="hero-bio">
+          Computer Science Engineering student at EHTP with hands-on experience in security
+          assessment, vulnerability analysis, DevSecOps pipelines, and security monitoring.
+          I investigate suspicious activity, document findings, and build defensive tools
+          with a strong interest in SOC operations, threat detection, and incident response.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="src/CV.pdf" class="btn btn-ghost" download>↓ Download Resume</a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/echoenvoy"   class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">⌘ GitHub</a>
+          <a href="https://www.linkedin.com/in/hamza-amhidi-815601329/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in LinkedIn</a>
+          <button type="button" class="social-link copy-email-btn" data-email="amhidihamza@gmail.com" aria-label="Copy email address">@ Email</button>
+        </div>
+      </div>
+
+      <!-- Right: Terminal widget -->
+      <div class="hero-terminal" aria-hidden="true">
+        <div class="term-titlebar">
+          <div class="term-dot r"></div>
+          <div class="term-dot y"></div>
+          <div class="term-dot g"></div>
+          <span class="term-title-text">bash — Hamza@cyberdev: ~</span>
+        </div>
+        <div class="term-body">
+
+          <div class="tl">
+            <span class="tp">Hamza@cyberdev:~$</span>
+            <span class="tc" data-typed="whoami" data-speed="80" data-pause="200"></span>
+          </div>
+          <div class="to green">Hamza.Amhidi // SOC analyst &amp; cyber student</div>
+
+          <div class="tl" style="margin-top:4px;">
+            <span class="tp">Hamza@cyberdev:~$</span>
+            <span class="tc" data-typed="cat expertise.txt" data-speed="60" data-pause="200"></span>
+          </div>
+          <div class="to">Security Monitoring  · Incident Response</div>
+          <div class="to">Vulnerability Assessment · DevSecOps</div>
+          <div class="to">SIEM (Wazuh, ELK)    · Network Security · CTF</div>
+
+          <div class="tl" style="margin-top:4px;">
+            <span class="tp">Hamza@cyberdev:~$</span>
+            <span class="tc" data-typed="ls ./certs/" data-speed="60" data-pause="200"></span>
+          </div>
+          <div class="to cyan">Cisco_Cyber.crt &nbsp; Cisco_Network.crt</div>
+          <div class="to cyan">freeCodeCamp.crt &nbsp; EF_SET_C1.crt</div>
+
+          <div class="tl" style="margin-top:4px;">
+            <span class="tp">Hamza@cyberdev:~$</span>
+            <span class="term-cursor-blink"></span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     SECTIONS PREVIEW (MAIN VIEW)
+════════════════════════════════════════════ -->
+<section id="sectionsHome" aria-labelledby="sections-home-heading">
+  <div class="container">
+    <p class="section-overline">Main / Sections</p>
+    <h2 class="section-heading" id="sections-home-heading">Explore <em>Sections</em></h2>
+
+    <div class="sections-preview-grid">
+      <article class="section-preview-card reveal" role="article" aria-label="About section preview">
+        <h3>About</h3>
+        <p>Background, mindset, and key profile highlights.</p>
+        <button type="button" class="btn btn-ghost section-detail-btn" data-section-target="about">See details</button>
+      </article>
+
+      <article class="section-preview-card reveal reveal-delay-1" role="article" aria-label="Experience section preview">
+        <h3>Experience</h3>
+        <p>Professional roles, responsibilities, and applied security work.</p>
+        <button type="button" class="btn btn-ghost section-detail-btn" data-section-target="experience">See details</button>
+      </article>
+
+      <article class="section-preview-card reveal reveal-delay-2" role="article" aria-label="Skills section preview">
+        <h3>Skills</h3>
+        <p>Core technical capabilities across development and security.</p>
+        <button type="button" class="btn btn-ghost section-detail-btn" data-section-target="skills">See details</button>
+      </article>
+
+      <article class="section-preview-card reveal reveal-delay-3" role="article" aria-label="Projects section preview">
+        <h3>Projects</h3>
+        <p>Featured work with technology stack and links.</p>
+        <button type="button" class="btn btn-ghost section-detail-btn" data-section-target="projects">See details</button>
+      </article>
+
+      <article class="section-preview-card reveal" role="article" aria-label="Certifications section preview">
+        <h3>Certifications</h3>
+        <p>Active certifications with issuer and verification links.</p>
+        <button type="button" class="btn btn-ghost section-detail-btn" data-section-target="certifications">See details</button>
+      </article>
+
+      <article class="section-preview-card reveal" role="article" aria-label="Contact section preview">
+        <h3>Contact</h3>
+        <p>Get in touch for opportunities and collaborations.</p>
+        <button type="button" class="btn btn-ghost section-detail-btn" data-section-target="contact">See details</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="detail-nav-wrap" id="detailNavWrap" aria-live="polite">
+  <div class="container detail-nav-inner">
+    <button type="button" class="btn btn-ghost" id="backToPreview">← Back to main previews</button>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     EXPERIENCE
+════════════════════════════════════════════ -->
+<section id="experience" class="detail-section" aria-labelledby="experience-heading">
+  <div class="container">
+
+    <p class="section-overline">02 / Experience</p>
+    <h2 class="section-heading" id="experience-heading">
+      Professional <em>Experience</em>
+    </h2>
+
+    <div class="experience-timeline">
+
+      <article class="experience-card reveal">
+        <div class="experience-header">
+          <div>
+            <h3>Cybersecurity Engineer Intern</h3>
+            <h4>M2M Group</h4>
+          </div>
+          <span class="experience-date">Jul 2026 – Aug 2026</span>
+        </div>
+
+        <p class="experience-location">📍 Casablanca, Morocco • 2 months</p>
+
+        <ul class="experience-list">
+          <li>Performed security assessments and vulnerability analysis on web applications.</li>
+          <li>Analyzed application behavior and security weaknesses to identify potential attack scenarios.</li>
+          <li>Conducted phishing simulations and assessed potential security risks.</li>
+          <li>Documented security findings, evidence, impact, and remediation recommendations.</li>
+          <li>Used security testing tools to investigate vulnerabilities and support security analysis.</li>
+        </ul>
+
+        <div class="experience-tags">
+          <span>Vulnerability Assessment</span>
+          <span>Web Security</span>
+          <span>Phishing Simulation</span>
+          <span>Reporting</span>
+        </div>
+      </article>
+
+      <article class="experience-card reveal reveal-delay-1">
+        <div class="experience-header">
+          <div>
+            <h3>DevSecOps Engineer Intern</h3>
+            <h4>Digital Gate</h4>
+          </div>
+          <span class="experience-date">Jun 2026 – Jul 2026</span>
+        </div>
+
+        <p class="experience-location">📍 Rabat, Morocco • 2 months</p>
+
+        <ul class="experience-list">
+          <li>Developed an automated DevSecOps CI/CD pipeline integrating security testing and vulnerability scanning.</li>
+          <li>Implemented SAST, security monitoring, and log analysis using Semgrep, SonarQube, and Wazuh.</li>
+          <li>Supported incident detection and investigation using TheHive, Docker, and Kubernetes.</li>
+        </ul>
+
+        <div class="experience-tags">
+          <span>CI/CD</span>
+          <span>Semgrep</span>
+          <span>SonarQube</span>
+          <span>Wazuh</span>
+          <span>TheHive</span>
+          <span>Docker</span>
+          <span>Kubernetes</span>
+        </div>
+      </article>
+
+      <article class="experience-card reveal reveal-delay-2">
+        <div class="experience-header">
+          <div>
+            <h3>IT Intern – Web Application Developer</h3>
+            <h4>ONSSA</h4>
+          </div>
+          <span class="experience-date">Jul 2025</span>
+        </div>
+
+        <p class="experience-location">📍 Rabat, Morocco • 1 month</p>
+
+        <ul class="experience-list">
+          <li>Developed a full-stack web application for inventory and delivery management using Flask and PostgreSQL.</li>
+          <li>Implemented real-time tracking, role-based access control, and inventory management features.</li>
+        </ul>
+
+        <div class="experience-tags">
+          <span>Flask</span>
+          <span>PostgreSQL</span>
+          <span>Python</span>
+          <span>RBAC</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════ -->
+<section id="about" class="detail-section" aria-labelledby="about-heading">
+  <div class="container">
+    <p class="section-overline">05 / Background</p>
+    <h2 class="section-heading" id="about-heading">Who I <em>Am</em></h2>
+
+    <div class="about-layout">
+
+      <div class="about-text reveal">
+        <p>
+          I'm a Cybersecurity Engineering student with hands-on experience in security assessment,
+          vulnerability analysis, networking, and security testing, and a strong interest in
+          SOC operations, threat detection, incident response, and security monitoring.
+        </p>
+        <p>
+          I'm comfortable identifying suspicious activity, analyzing security events, investigating
+          vulnerabilities, and documenting findings clearly. My foundation covers TCP/IP networking,
+          web security, penetration testing, and defensive security concepts, backed by daily work
+          with Wireshark, Burp Suite, Python, Git, Docker, and security labs.
+        </p>
+        <p>
+          Outside of internships I practice web security, OSINT, forensics, reverse engineering
+          through CTFs (HackTheBox, PicoCTF) and sharpen my problem solving on Codeforces,
+          LeetCode, and CSES.
+        </p>
+
+        <div class="about-background reveal reveal-delay-2">
+          <p class="about-background-title">Academic Background</p>
+
+          <div class="education-timeline">
+            <article class="education-card reveal">
+              <div class="education-header">
+                <div>
+                  <h3>Engineering Degree in Computer Science</h3>
+                  <h4>École Hassania des Travaux Publics (EHTP)</h4>
+                </div>
+
+                <span class="education-date">Oct 2024 – Present</span>
+              </div>
+
+              <p class="education-location">📍 Casablanca, Morocco</p>
+
+              <p class="education-description">
+                Computer Engineering program focused on software engineering,
+                cybersecurity, algorithms, operating systems, networking,
+                databases, artificial intelligence and secure software development.
+              </p>
+
+              <div class="education-tags">
+                <span>Cybersecurity</span>
+                <span>Software Engineering</span>
+                <span>Networking</span>
+                <span>Databases</span>
+                <span>Operating Systems</span>
+                <span>Algorithms</span>
+              </div>
+            </article>
+
+            <article class="education-card reveal reveal-delay-1">
+              <div class="education-header">
+                <div>
+                  <h3>Preparatory Classes (MP)</h3>
+                  <h4>CPGE Moulay Ali Chérif – Errachidia</h4>
+                </div>
+
+                <span class="education-date">Sep 2022 – Sep 2024</span>
+              </div>
+
+              <p class="education-location">📍 Errachidia, Morocco</p>
+
+              <p class="education-description">
+                Intensive Mathematics and Physics program preparing students
+                for engineering schools through rigorous theoretical and
+                practical training.
+              </p>
+
+              <div class="education-tags">
+                <span>Advanced Mathematics</span>
+                <span>Physics</span>
+                <span>Algorithms</span>
+                <span>Probability</span>
+                <span>Statistics</span>
+                <span>Mechanics</span>
+                <span>Electricity</span>
+                <span>Thermodynamics</span>
+                <span>Optics</span>
+                <span>Problem Solving</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-ghost" style="margin-top:8px;">Get in Touch</a>
+      </div>
+
+      <div class="about-stats reveal reveal-delay-2">
+        <!-- <div class="stat-item">
+          <div class="stat-num">2<sup>+</sup></div>
+          <div class="stat-lbl">Years Experience</div>
+        </div> -->
+        <div class="stat-item">
+          <div class="stat-num">10<sup>+</sup></div>
+          <div class="stat-lbl">CTF Contests</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">500<sup>+</sup></div>
+          <div class="stat-lbl">Problems Solved</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">9</div>
+          <div class="stat-lbl">Projects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">12<sup>+</sup></div>
+          <div class="stat-lbl">Certifications</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     SKILLS
+════════════════════════════════════════════ -->
+<section id="skills" class="detail-section" aria-labelledby="skills-heading">
+  <div class="container">
+    <p class="section-overline">03 / Capabilities</p>
+    <h2 class="section-heading" id="skills-heading">Technical <em>Skills</em></h2>
+
+    <div class="skills-grid">
+
+  <div class="skill-block reveal">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🛡️</span>
+      Security
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Security Monitoring</span>
+      <span class="tag">Vulnerability Assessment</span>
+      <span class="tag">Incident Response Fundamentals</span>
+      <span class="tag">Threat Analysis</span>
+      <span class="tag">Phishing Analysis</span>
+      <span class="tag">Penetration Testing</span>
+      <span class="tag">OWASP Top 10</span>
+      <span class="tag">Security Assessment</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-1">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🌐</span>
+      Networking
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">TCP/IP</span>
+      <span class="tag">HTTP/HTTPS</span>
+      <span class="tag">DNS</span>
+      <span class="tag">Network Security</span>
+      <span class="tag">Packet Analysis</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-2">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">📡</span>
+      SIEM &amp; Security Monitoring
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Wazuh</span>
+      <span class="tag">Elastic Stack (ELK)</span>
+      <span class="tag">TheHive</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-3">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🔧</span>
+      Security Tools
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Wireshark</span>
+      <span class="tag">Burp Suite</span>
+      <span class="tag">MobSF</span>
+      <span class="tag">OWASP ZAP</span>
+      <span class="tag">SQLMap</span>
+      <span class="tag">Semgrep</span>
+      <span class="tag">SonarQube</span>
+      <span class="tag">JADX</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🔐</span>
+      Security Concepts
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">CIA Triad</span>
+      <span class="tag">Authentication &amp; Authorization</span>
+      <span class="tag">Access Control</span>
+      <span class="tag">Web Security</span>
+      <span class="tag">Cryptography</span>
+      <span class="tag">CTF</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-1">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">⚙️</span>
+      Systems &amp; DevOps
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Linux</span>
+      <span class="tag">Git</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Kubernetes</span>
+      <span class="tag">CI/CD</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-2">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">💻</span>
+      Programming &amp; Scripting
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Python</span>
+      <span class="tag">Java</span>
+      <span class="tag">C/C++</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">SQL</span>
+      <span class="tag">PHP</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-3">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🚀</span>
+      Frameworks &amp; Databases
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Flask</span>
+      <span class="tag">Tkinter</span>
+      <span class="tag">PostgreSQL</span>
+      <span class="tag">MySQL</span>
+      <span class="tag">SQLite</span>
+      <span class="tag">NoSQL</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🏆</span>
+      Competitive Programming &amp; CTF
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">HackTheBox (echooenvoy)</span>
+      <span class="tag">PicoCTF</span>
+      <span class="tag">Codeforces 1239 (EchooHM)</span>
+      <span class="tag">LeetCode</span>
+      <span class="tag">CSES</span>
+      <span class="tag">500+ problems solved</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-1">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🗣️</span>
+      Languages
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Arabic (Native)</span>
+      <span class="tag">French (B2)</span>
+      <span class="tag">English (B2)</span>
+    </div>
+  </div>
+
+  <div class="skill-block reveal reveal-delay-2">
+    <div class="skill-block-header">
+      <span class="skill-block-icon">🤝</span>
+      Soft Skills
+    </div>
+    <div class="tags-wrap">
+      <span class="tag">Problem-Solving</span>
+      <span class="tag">Teamwork</span>
+      <span class="tag">Adaptability</span>
+      <span class="tag">Autonomy</span>
+      <span class="tag">Organization</span>
+    </div>
+  </div>
+
+</div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PROJECTS
+════════════════════════════════════════════ -->
+<section id="projects" class="detail-section" aria-labelledby="projects-heading">
+  <div class="container">
+    <p class="section-overline">01 / Work</p>
+    <h2 class="section-heading" id="projects-heading">Featured <em>Projects</em></h2>
+
+    <!-- Filter Bar -->
+    <div class="filter-strip" id="filterBar" role="group" aria-label="Filter projects by category"></div>
+
+    <!-- Projects Grid — populated by JS -->
+    <div class="projects-grid" id="projectsGrid" aria-live="polite" aria-label="Project list">
+      <!-- Skeleton loaders -->
+      <div class="project-card" style="pointer-events:none;opacity:0.4;">
+        <div class="card-preview" style="background:var(--bg-secondary);"></div>
+        <div class="card-body">
+          <div style="height:18px;background:var(--surface);border-radius:3px;margin-bottom:12px;width:70%;"></div>
+          <div style="height:12px;background:var(--surface);border-radius:3px;margin-bottom:8px;"></div>
+          <div style="height:12px;background:var(--surface);border-radius:3px;width:80%;"></div>
+        </div>
+      </div>
+      <div class="project-card" style="pointer-events:none;opacity:0.25;">
+        <div class="card-preview" style="background:var(--bg-secondary);"></div>
+        <div class="card-body">
+          <div style="height:18px;background:var(--surface);border-radius:3px;margin-bottom:12px;width:60%;"></div>
+          <div style="height:12px;background:var(--surface);border-radius:3px;margin-bottom:8px;"></div>
+          <div style="height:12px;background:var(--surface);border-radius:3px;width:85%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-detail-view" id="projectDetailView" hidden aria-live="polite" aria-label="Project details view">
+      <button type="button" class="btn btn-ghost project-detail-back" id="projectDetailBackBtn">← Back to projects</button>
+
+      <article class="project-detail-card" id="projectDetailCard">
+        <!-- Filled by script.js -->
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     CERTIFICATIONS
+════════════════════════════════════════════ -->
+<section id="certifications" class="detail-section" aria-labelledby="certs-heading">
+  <div class="container">
+    <p class="section-overline">04 / Credentials</p>
+    <h2 class="section-heading" id="certs-heading">Certifi<em>cations</em></h2>
+
+    <div class="certs-grid">
+
+      <div class="cert-card reveal">
+        <div class="cert-logo">🔒</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Introduction to Cybersecurity</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+        <div class="cert-date">Issued: Nov 2025</div>
+        <a href="https://www.credly.com/badges/ceea7656-2ed5-4f0f-96a3-5b6ae67c67bb/public_url" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Introduction to Cybersecurity certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-logo">☕</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Java</div>
+        <div class="cert-issuer">Sololearn</div>
+        <div class="cert-date">Issued: Jan 2026 · ID: CC-4YAAN1KP</div>
+        <a href="https://www.sololearn.com/certificates/CC-4YAAN1KP" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Java certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-logo">🧩</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Problem Solving Certificate</div>
+        <div class="cert-issuer">HackerRank</div>
+        <div class="cert-date">Issued: Jan 2026 · ID: F1AA1DF2E02B</div>
+        <a href="https://www.hackerrank.com/certificates/F1AA1DF2E02B" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Problem Solving certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-logo">🐍</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Python Developer</div>
+        <div class="cert-issuer">Sololearn</div>
+        <div class="cert-date">Issued: Aug 2025 · ID: CC-HXXGLFLH</div>
+        <a href="https://www.sololearn.com/certificates/CC-HXXGLFLH" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Python Developer certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-logo">📜</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Legacy JavaScript Algorithms and Data Structures</div>
+        <div class="cert-issuer">freeCodeCamp</div>
+        <div class="cert-date">Issued: Sep 2025 · ID: echooenvoy-ljaads</div>
+        <a href="https://www.freecodecamp.org/certification/echooenvoy/javascript-algorithms-and-data-structures" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify JavaScript certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-logo">🎨</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Responsive Web Design</div>
+        <div class="cert-issuer">freeCodeCamp</div>
+        <div class="cert-date">Issued: Aug 2025 · ID: echooenvoy-rwd</div>
+        <a href="https://www.freecodecamp.org/certification/echooenvoy/responsive-web-design" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Responsive Web Design certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-logo">⚡</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">C++</div>
+        <div class="cert-issuer">Sololearn</div>
+        <div class="cert-date">Issued: Sep 2025 · ID: CC-RA9PL3MG</div>
+        <a href="https://www.sololearn.com/certificates/CC-RA9PL3MG" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify C++ certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-logo">🌐</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Web Development</div>
+        <div class="cert-issuer">Sololearn</div>
+        <div class="cert-date">Issued: Sep 2025 · ID: CC-7S94ZMFE</div>
+        <a href="https://www.sololearn.com/certificates/CC-7S94ZMFE" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Web Development certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-logo">🔓</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Introduction to Open Source</div>
+        <div class="cert-issuer">IBM</div>
+        <div class="cert-date">Issued: Aug 2025</div>
+        <a href="https://courses.cognitiveclass.ai/certificates/83a86547fc30445280d96f019c5ce53e" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Introduction to Open Source certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-logo">🛡️</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">MOOC Cybersécurité</div>
+        <div class="cert-issuer">Cyberini</div>
+        <div class="cert-date">ID: MOO2518539KM</div>
+        <a href="https://cyberini.com/certificat/HMHI-MOOC-Cybersecurite-Gratuit-Certificat-de-completion-du-MOOC-Cybersecurite-Cyberini45c85a78678aeec9ef710e89d676b2bf.pdf" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify MOOC Cybersécurité certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-logo">🔐</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Fundamentals of Cyber Security</div>
+        <div class="cert-issuer">upGrad</div>
+        <div class="cert-date">ID: h3gauhMchoLEzidl</div>
+        <a href="https://certificates.upgrad.com/a40daef5-2326-44d8-968d-2fffc45af73e-Free%20Course%20Completion-1EBOWwdIP3wRiPgJ.jpeg" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Fundamentals of Cyber Security certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-logo">🧪</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Scientific Computing with Python</div>
+        <div class="cert-issuer">freeCodeCamp</div>
+        <div class="cert-date">Issued: Jun 2025 · ID: echooenvoy-scwp</div>
+        <a href="https://www.freecodecamp.org/certification/echooenvoy/scientific-computing-with-python-v7" class="cert-verify" target="_blank" rel="noopener noreferrer" aria-label="Verify Scientific Computing with Python certification">
+          ↗ Verify Certificate
+        </a>
+      </div>
+
+
+      <div class="cert-card reveal">
+        <div class="cert-logo">🌍</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">Network Basics &amp; Network Defense</div>
+        <div class="cert-issuer">Cisco Networking Academy</div>
+        <div class="cert-date">Networking fundamentals and defensive network security</div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-logo">🇬🇧</div>
+        <span class="cert-badge">Active</span>
+        <div class="cert-name">EF SET English Certificate — C1</div>
+        <div class="cert-issuer">EF Standard English Test</div>
+        <div class="cert-date">Proficiency level: C1</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════ -->
+<section id="contact" class="detail-section" aria-labelledby="contact-heading">
+  <div class="container">
+    <p class="section-overline">06 / Reach Out</p>
+    <h2 class="section-heading" id="contact-heading">Let's <em>Connect</em></h2>
+
+    <div class="contact-layout">
+
+      <!-- Left: Info -->
+      <div class="contact-info reveal">
+        <p>
+          Open to SOC analyst and cybersecurity opportunities, internships, and
+          collaborations on security projects. Feel free to reach out.
+        </p>
+
+        <div class="contact-links">
+
+          <button class="contact-item" id="copyEmailBtn" data-email="amhidihamza@gmail.com" aria-label="Copy email address">
+            <div class="ci-icon">✉️</div>
+            <div class="ci-body">
+              <span class="ci-label">Email</span>
+              <span class="ci-value">amhidihamza@gmail.com</span>
+            </div>
+          </button>
+
+          <a href="https://github.com/echoenvoy" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <div class="ci-icon">🐙</div>
+            <div class="ci-body">
+              <span class="ci-label">GitHub</span>
+              <span class="ci-value">github.com/echoenvoy</span>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com/in/hamza-amhidi-815601329/" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <div class="ci-icon">💼</div>
+            <div class="ci-body">
+              <span class="ci-label">LinkedIn</span>
+              <span class="ci-value">linkedin.com/in/hamza-amhidi-815601329</span>
+            </div>
+          </a>
+
+          <a href="src/CV.pdf" class="contact-item" download aria-label="Download resume PDF">
+            <div class="ci-icon">📄</div>
+            <div class="ci-body">
+              <span class="ci-label">Resume</span>
+              <span class="ci-value">Download PDF ↓</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+
+      <div class="footer-logo">
+        <span>[</span> Hamza.Amhidi <span>]</span>
+      </div>
+
+      <ul class="footer-nav" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Hamza Amhidi — Built with vanilla HTML, CSS &amp; JS.
+        No trackers. No analytics. Privacy-first.
+      </p>
+
+    </div>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();
+// Typing animation for logo name with consistent speed
+const logoName = 'Amhidi Hamza';
+const logoTypingEl = document.getElementById('logo-typing-name');
+const logoCursorEl = document.getElementById('logo-cursor');
+let typingTimeout;
+
+function typeLogoNameConsistent() {
+  logoTypingEl.textContent = '';
+  let i = 0;
+  clearTimeout(typingTimeout);
+  logoCursorEl.style.display = 'inline-block';
+  function typeNext() {
+    logoTypingEl.textContent = logoName.slice(0, i);
+    i++;
+    if (i <= logoName.length) {
+      typingTimeout = setTimeout(typeNext, 180);
+    }
+  }
+  typeNext();
+}
+
+typeLogoNameConsistent();
+setInterval(typeLogoNameConsistent, 10000);
+</script>
+</body>
+</html>

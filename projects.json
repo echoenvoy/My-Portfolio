@@ -1,0 +1,98 @@
+[
+  {
+    "title": "SecOps-Pipeline",
+    "description": "An automated DevSecOps CI/CD pipeline integrating security testing, static vulnerability scanning, code-quality analysis, containerized deployment with Kubernetes, and continuous security monitoring and incident investigation.",
+    "technologies": ["Docker", "Kubernetes", "Jenkins", "Semgrep", "SonarQube", "Wazuh", "ELK", "TheHive"],
+    "link": "https://github.com/echoenvoy/SecOps-Pipeline",
+    "image": "",
+    "type": "Cybersecurity"
+  },
+  {
+    "title": "FlaskGuard",
+    "description": "A lightweight Web Application Firewall that detects and blocks common web attacks with real-time filtering, combining regex rules with a Naive Bayes classifier.",
+    "technologies": ["Python", "Flask", "Scikit-learn", "Naive Bayes", "WAF", "OWASP"],
+    "link": "https://github.com/echoenvoy/FlaskGuard",
+    "image": "",
+    "type": "Cybersecurity"
+  },
+  {
+    "title": "Vulnerable PHP Website",
+    "description": "A deliberately vulnerable PHP web application covering 13+ attack vectors (SQLi, XSS, CSRF, file upload RCE, SSRF, SSTI, IDOR, JWT manipulation, race conditions, broken authentication) for practicing security testing in a safe local lab.",
+    "technologies": ["PHP", "MySQL", "Docker", "JWT", "OWASP", "Penetration Testing"],
+    "link": "https://github.com/echoenvoy/Vulnerable_PHP_Website",
+    "image": "",
+    "type": "Cybersecurity"
+  },
+  {
+    "title": "Substitution Cipher Decoder",
+    "description": "A Python cryptanalysis tool that breaks monoalphabetic substitution ciphers using frequency analysis, bigram scoring, and simulated annealing, with interactive refinement mode and automated testing.",
+    "technologies": ["Python", "Cryptanalysis", "Simulated Annealing", "Frequency Analysis", "NLP"],
+    "link": "https://github.com/echoenvoy/Substitution-Cipher-Decoder",
+    "image": "",
+    "type": "Cybersecurity"
+  },
+  {
+    "title": "Fake Hacker",
+    "description": "A harmless cybersecurity-themed project that simulates hacker-style activity for demonstration and entertainment, without performing any real attacks.",
+    "technologies": ["Python", "Pandas", "Scikit-learn", "SQLite", "Cybersecurity"],
+    "link": "https://github.com/echoenvoy/Fake-Hacker",
+    "image": "",
+    "type": "Cybersecurity"
+  },
+  {
+    "title": "Angry Compiler",
+    "description": "A Python-based tool that compiles and runs your Python files while turning execution errors into an intentionally aggressive judging experience.",
+    "technologies": ["Python", "Compiler", "CLI", "Automation"],
+    "link": "https://github.com/echoenvoy/Angry-Compiler",
+    "image": "",
+    "type": "Tool"
+  },
+  {
+    "title": "SIV Transit Dashboard",
+    "description": "A real-time public transport monitoring platform with MQTT-based GPS/CAN telemetry, a Node.js backend, MySQL persistence, WebSocket updates, and a React dashboard for live fleet tracking and alert management.",
+    "technologies": ["Node.js", "React", "MQTT", "WebSocket", "MySQL", "Docker", "REST APIs"],
+    "link": "https://github.com/echoenvoy",
+    "image": "",
+    "type": "Web"
+  },
+  {
+    "title": "Stock Manager Pro",
+    "description": "Stock Manager Pro is a web-based inventory management system built with Flask, PostgreSQL, and vanilla JavaScript. It streamlines product tracking, delivery management, and employee control with analytics and secure authentication.",
+    "technologies": ["Python", "Flask", "PostgreSQL", "HTML", "CSS", "JavaScript"],
+    "link": "https://github.com/echoenvoy/Stock-Manager-Pro",
+    "image": "",
+    "type": "Web"
+  },
+  {
+    "title": "HMShop (Apex-HMShop)",
+    "description": "A responsive eCommerce single-page application built with HTML, CSS, and JavaScript. Includes search, filters, wishlist, persistent cart, checkout simulation, and light/dark mode.",
+    "technologies": ["HTML", "CSS", "JavaScript", "SPA", "localStorage"],
+    "link": "https://github.com/echoenvoy/Apex-HMShop",
+    "image": "",
+    "type": "Web"
+  },
+  {
+    "title": "Customer Segmentation — RFM & K-Means",
+    "description": "An end-to-end customer analytics pipeline with data cleaning, RFM feature engineering, EDA, SQLite storage, and K-Means clustering to identify VIP, Loyal, and At-Risk customers.",
+    "technologies": ["Python", "Pandas", "Scikit-learn", "SQL", "SQLite", "Machine Learning"],
+    "link": "https://github.com/echoenvoy",
+    "image": "",
+    "type": "Data"
+  },
+  {
+    "title": "Nine Men Morris (Jeu du Moulin)",
+    "description": "A C console implementation of Nine Men's Morris with full rule enforcement (mill detection, captures, win conditions), Player vs Machine modes, and 3 AI difficulty levels, structured across 8 source files.",
+    "technologies": ["C", "Console UI", "Game AI", "Data Structures"],
+    "link": "https://github.com/echoenvoy/Nine-Men-Morris",
+    "image": "",
+    "type": "Game"
+  },
+  {
+    "title": "Tic-Tac-Toe Ultimate",
+    "description": "A feature-rich desktop Tic-Tac-Toe game built with Python and Tkinter, featuring multiple AI levels including unbeatable Minimax, a move timer, score tracking, and save/load support.",
+    "technologies": ["Python", "Tkinter", "Pygame", "Minimax", "JSON"],
+    "link": "https://github.com/echoenvoy/Tic-Tac-Toe-Game",
+    "image": "",
+    "type": "Game"
+  }
+]
